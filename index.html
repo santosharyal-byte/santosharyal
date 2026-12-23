@@ -6,7 +6,7 @@
 <title>Santosh Aryal | Geotechnical Engineering</title>
 <meta name="description" content="Santosh Aryal, MS student at Virginia Tech. Research on geotechnical resilience and seismic site response, fieldwork in Nepal, and publications.">
 <style>
-:root{--paper:#f9f7ef;--ink:#102f39;--rust:#ab4021;--line:#cdcfc5}
+:root{--paper:#f9f7ef;--ink:#112c49;--rust:#ad1736;--line:#cdcfc5}
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);margin:0;font:17px/1.65 Arial,sans-serif}
 .wrap{width:min(86%,1240px);margin:auto}
@@ -29,7 +29,7 @@ nav a:last-child{border:1px solid;padding:8px 19px;border-radius:30px}
 .tag:before{content:"";width:30px;border-top:2px solid}
 h1,h2,h3{font:400 1em/1.09 Georgia,serif;letter-spacing:-.045em;margin:0}
 h1{font-size:clamp(72px,7.9vw,114px);margin:18px 0 22px;letter-spacing:-.056em}
-h1 span{color:#d45c32}
+h1 span{color:#c12143}
 .lead p{max-width:min(44vw,550px);font-size:clamp(18px,1.55vw,23px);line-height:1.5}
 p{color:#3d5358;margin:12px 0 0;max-width:64ch}
 .actions{margin-top:30px}
@@ -62,7 +62,7 @@ section.wrap{grid-template-columns:32% 68%}
 }
 @media(max-width:850px){
 header{height:70px}#menu{display:block;font-size:16px;font-weight:bold}
-nav{display:none;position:absolute;top:100%;background:var(--paper);width:100%;padding:22px;box-shadow:0 16px 30px #102f391a}
+nav{display:none;position:absolute;top:100%;background:var(--paper);width:100%;padding:22px;box-shadow:0 16px 30px #112c491a}
 nav.open{display:grid}
 nav a:last-child{border:0;padding:0}
 section.wrap{display:block;padding:48px 0}
@@ -88,28 +88,45 @@ article{break-inside:avoid}h2{break-after:avoid}
 p,.dark p,.dark .meta,time,.meta,.org{font-size:10pt;color:black;margin:4px 0}
 .links a{font-size:0}.links a:after{content:attr(href);font-size:9pt}.links{display:block;margin:0}.links a{display:block;width:fit-content}
 }
+.hello{display:flex;align-items:center;gap:14px;color:var(--rust)}
+.hello [lang]{font:600 26px/1.3 "Noto Serif Devanagari","Nirmala UI",serif}
+.weave{height:12px;background:#112c49 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath fill='%23c52b43' d='M0 6 10 0 20 6 10 12ZM20 6 30 0 40 6 30 12Z'/%3E%3Cpath fill='%23ffdda3' d='M4 6 10 2 16 6 10 10ZM26 6 30 3 34 6 30 9Z'/%3E%3Cpath fill='%23112c49' d='M7 6 10 4 13 6 10 8Z'/%3E%3C/svg%3E") center}
+@media(max-width:440px){.hello{gap:8px}.hello [lang]{font-size:21px}.hello .tag{font-size:10px;gap:8px;letter-spacing:.5px}}
+@media print{.hello,.weave{display:none}}
 </style>
 </head>
 <body id="top">
 <div class="hero">
 <header class="wrap">
-<a class="brand" href="#top"><svg width="43" height="33" viewBox="0 0 46 32" aria-hidden="true"><path d="M0 17H9L12 12L16 24L21 2L26 30L31 9L35 21L38 17H46" stroke="#bc4e2d" stroke-width="2.5" fill="none" stroke-linejoin="round"/></svg>Santosh Aryal</a>
+<a class="brand" href="#top"><svg width="43" height="33" viewBox="0 0 46 32" aria-hidden="true"><path d="M0 17H9L12 12L16 24L21 2L26 30L31 9L35 21L38 17H46" stroke="#bd193c" stroke-width="2.5" fill="none" stroke-linejoin="round"/></svg>Santosh Aryal</a>
 <button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
 <nav id="nav"><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
 </header>
 <div class="wrap lead">
-<div class="tag">Geotechnical Engineering</div>
+<div class="hello"><span lang="ne">नमस्ते</span><span class="tag">Geotechnical Engineering</span></div>
 <h1>Santosh Aryal<span>.</span></h1>
 <p>I’m an MS student at Virginia Tech. I study how local ground conditions shape earthquake shaking and how roads recover after natural hazards.</p>
 <div class="actions"><a class="primary" href="#research">Explore research &nbsp; ↓</a><button onclick="window.print()">Print résumé <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2v14m-5-5 5 5 5-5M4 15v6h16v-6"/></svg></button></div>
 </div>
 <svg id="land" viewBox="0 0 1440 560" aria-hidden="true">
 <defs><clipPath id="disc"><circle cx="1130" cy="171" r="133"/></clipPath></defs>
-<circle cx="1130" cy="171" r="133" fill="#e67543"/>
+<circle cx="1130" cy="171" r="133" fill="#e44941"/>
 <g clip-path="url(#disc)" id="sun"></g>
 <g id="mountains"></g>
+<!-- Tiered Nepalese temple, drawn in silhouette -->
+<g transform="translate(1284 418)" fill="#101f35">
+<path d="M-560 145 Q-412 121 -340 120 T-155 66 L-100 24 L0 15 L60 -5 L156 -48 V145Z"/>
+<path d="M-100 23v-8h14V7h12v-8h148V6h13v9h15v12z"/>
+<path d="M-65 4v-69H65V4zM-47 -66v-51H47v51zM-30 -119v-41H30v41z"/>
+<g id="windows"></g>
+<g id="roofs"></g>
+<path d="M-9 -182L-3 -205L0 -235L3 -205L9 -182Z"/>
+<g fill="#eab36d"><circle cy="-215" r="3"/><circle cy="-208" r="4"/><path d="M-6 -201H6L4 -197H-4Z"/></g>
+</g>
+<g id="bunting"></g>
 </svg>
 </div>
+<div class="weave" aria-hidden="true"></div>
 <main>
 <section id="about" class="wrap">
 <div><div class="tag">01 / About</div><h2>Background</h2></div>
@@ -174,11 +191,11 @@ function path(group,d,fill,stroke='none',width=1){
 }
 for(let i=0;i<40;i++)path('sun','M980 '+(94+i*5)+'h300','none','#f8ecd8',.2+i*.065);
 const layers=[
- [[495,540,595,491,715,353,792,286,834,305,925,201,986,238,1088,165,1196,254,1327,138,1440,236],'#bfc9bd'],
- [[460,555,670,435,802,325,851,332,928,262,964,251,1045,130,1090,196,1120,212,1200,320,1320,244,1440,270],'#72969a'],
- [[0,455,170,486,355,471,525,506,716,422,829,367,900,393,1006,347,1082,321,1170,246,1200,262,1300,193,1380,275,1440,245],'#436f79'],
- [[0,492,140,473,306,506,485,520,665,467,840,436,960,459,1130,368,1270,343,1440,275],'#235360'],
- [[0,511,185,529,420,493,560,526,775,503,900,464,1040,477,1220,428,1440,360],'#102f39']
+ [[495,540,595,491,715,353,792,286,834,305,925,201,986,238,1088,165,1196,254,1327,138,1440,236],'#b7c4cc'],
+ [[460,555,670,435,802,325,851,332,928,262,964,251,1045,130,1090,196,1120,212,1200,320,1320,244,1440,270],'#627f9c'],
+ [[0,455,170,486,355,471,525,506,716,422,829,367,900,393,1006,347,1082,321,1170,246,1200,262,1300,193,1380,275,1440,245],'#3e6183'],
+ [[0,492,140,473,306,506,485,520,665,467,840,436,960,459,1130,368,1270,343,1440,275],'#224668'],
+ [[0,511,185,529,420,493,560,526,775,503,900,464,1040,477,1220,428,1440,360],'#112c49']
 ];
 layers.forEach(([pts,color],j)=>{
  let d='',samples=[];
@@ -189,6 +206,11 @@ layers.forEach(([pts,color],j)=>{
   samples.push([x,y]);d+=(d?'L':'M')+x+' '+y.toFixed(1)
  }
  path('mountains',d+'V561H'+pts[0]+'Z',color);
+ if(j===1){
+  // Trace the summit so the snow follows the ridge.
+  const snow=samples.filter(([x])=>x>=938&&x<=1164).map(([x,y])=>x+','+(y-.5).toFixed(1)).join('L');
+  path('mountains','M'+snow+'L1134 255 1104 233 1119 262 1080 213 1088 241 1052 170 1060 214 1047 199 1018 264 1028 217 994 259 1005 229 976 257 980 244 958 266Z','#fff9e9');
+ }
  for(let i=1;i<=48;i++){
   let line='';
   for(let k=0;k<samples.length;k+=3){
@@ -199,5 +221,20 @@ layers.forEach(([pts,color],j)=>{
   path('mountains',line,'none',j<2?'#fcf5de99':'#b2d6cb66',j<2?1:.72)
  }
 });
+for(const [width,y] of [[100,-56],[78,-107],[58,-153]]){
+ const w=width;
+ path('roofs',`M${-w} ${y-15} q8 14 25 8 Q-27 ${y-16} -11 ${y-33} h22 Q27 ${y-16} ${w-25} ${y-7} q17 6 25 -8 l-7 15 Q0 ${y+10} ${-w+7} ${y}Z`,'#101f35');
+ path('roofs',`M${-w+5} ${y-6} Q0 ${y+5} ${w-5} ${y-6}`,'none','#c58d60',1.7);
+ for(let n=-1;n<=1;n++){
+  const x=n*(w-27)*.62;
+  for(let k=-1;k<=1;k++)path('windows',`M${x+k*5-1.5} ${y+10}h3v${w/6}h-3Z`,'#edb069');
+ }
+}
+const rope=x=>256+.0018*(x-1340)*(1440-x)-.65*(x-1340);
+for(let i=0;i<7;i++){
+ let x=1341+i*14,y=rope(x);
+ path('bunting',`M${x} ${y}L${x+11} ${rope(x+11)}l4 16 -11 4Z`,['#284478','#fff2cf','#bd263f','#288273','#ffb342'][i%5])
+}
+path('bunting','M1340 256Q1390 232.5 1440 191','none','#112c49',1.5)
 </script>
 </body></html>
