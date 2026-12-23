@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Santosh Aryal | Earthquake Engineering</title>
+<meta name="description" content="Santosh Aryal studies seismic site response, ambient vibrations and machine learning at Virginia Tech.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142e39;--paper:#faf9f4;--rust:#ae4225;--line:#ccd1ca}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Arial,sans-serif}
+header,main,footer{width:min(88%,1190px);margin:auto}
+header,nav,footer,.brand,.actions,summary{display:flex;align-items:center}
+header,footer,summary{justify-content:space-between}
+header{padding:25px 0;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}
+nav,.actions{gap:clamp(18px,3vw,44px);font-size:15px;font-weight:600}
+a:hover,summary:hover{color:var(--rust)}
+.brand{gap:12px;font:bold 24px Georgia}
+.hero{display:grid;grid-template-columns:46% 54%;align-items:center;padding:clamp(64px,7vw,108px) 0}
+.label,figcaption,small{font:600 12px/1.6 'Courier New',monospace;letter-spacing:1.5px;text-transform:uppercase;color:var(--rust)}
+h1,h2,summary{font:normal 1em Georgia,serif;letter-spacing:-.04em}
+h1{font-size:clamp(86px,9.4vw,136px);line-height:.89;margin:26px 0 32px}
+h1 span{color:var(--rust)}
+p{color:#41555b;margin:0 0 18px;max-width:61ch}
+.intro{max-width:435px;font-size:clamp(18px,1.5vw,21px);line-height:1.55}
+.actions{margin-top:34px}
+.button{background:var(--ink);color:white;padding:14px 22px;border-radius:5px}
+.button:hover{background:var(--rust);color:white}
+figure{margin:0}
+figure svg{display:block;width:100%}
+figcaption{text-align:right;font-size:10px;color:#637379;letter-spacing:1px}
+section{border-top:1px solid var(--line);padding:64px 0;display:grid;grid-template-columns:34% 66%}
+h2{font-size:clamp(42px,4vw,60px);margin:8px 0 24px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-size:clamp(24px,2.25vw,35px);padding:22px 0;gap:18px;letter-spacing:-.025em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font:26px Arial;color:var(--rust)}
+details[open] summary:after{content:'−'}
+details p{margin-bottom:26px}
+#about p:first-child{font:normal 29px/1.35 Georgia;color:var(--ink)}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:14px}
+@media(max-width:760px){
+header{padding:18px 0}.brand{font-size:20px;gap:6px}.brand svg{width:34px}
+nav,.actions{font-size:14px;gap:16px}
+.hero,section{display:block;padding:42px 0}
+h1{font-size:clamp(72px,19vw,106px);margin:20px 0 26px}
+figure{margin:24px auto 0;max-width:490px}
+.label{font-size:11px}figcaption{font-size:9px}
+.button{padding:12px 15px}h2{margin-bottom:14px}
+}
+@media(max-width:390px){nav{gap:12px}.brand svg{display:none}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top" aria-label="Santosh Aryal home"><svg width="46" height="32" viewBox="0 0 46 32" aria-hidden="true"><path d="M0 17H9L12 12L16 24L21 2L26 30L31 9L35 21L38 17H46" stroke="#b94b2d" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg>SA</a>
+<nav><a href="#research">Research</a><a href="#about">About</a><a href="https://github.com/santosharyal-byte">GitHub</a></nav>
+</header>
+<main>
+<div class="hero">
+<div>
+<div class="label">PhD Student &nbsp;/&nbsp; Virginia Tech</div>
+<h1>Santosh<br>Aryal<span>.</span></h1>
+<p class="intro">I study how the ground beneath our feet shapes earthquake shaking, using ambient vibrations and machine learning.</p>
+<div class="actions"><a class="button" href="#research">Explore research &nbsp; ↓</a><a href="#about">About me</a></div>
+</div>
+<figure>
+<svg viewBox="0 0 620 455" role="img" aria-label="Decorative mountain landscape formed from overlapping seismic traces beneath a burnt orange sun">
+<circle cx="404" cy="126" r="100" fill="#df633a"/>
+<g id="ridges" stroke="#163b45" stroke-width="1.55" stroke-linejoin="round" fill="#faf9f4"></g>
+</svg>
+<figcaption>Fig. 01 &nbsp; / &nbsp; Seismic landscape · Illustration</figcaption>
+</figure>
+</div>
+<section id="research">
+<div><div class="label">01 / Current work</div><h2>Research</h2></div>
+<div>
+<details open><summary>Listening to ambient vibrations</summary>
+<p>Can everyday vibrations tell us how strongly a site will shake during an earthquake? I compare horizontal and vertical ground motion recorded across seasons and years. Their spectral ratio, known as mHVSR, helps me study which features persist over time.</p></details>
+<details><summary>Predicting site response</summary>
+<p>I train support vector regression models and neural networks to estimate site terms at 24 frequencies from 0.1 to 20 Hz. I test whether adding the individual horizontal and vertical spectra improves predictions from the spectral ratio alone.</p></details>
+<details><summary>Testing models at new locations</summary>
+<p>I keep entire stations and geographic regions out of training to see how well the models perform at new sites. I compare their predictions with a model based on V<sub>S30</sub>, the time-averaged shear-wave velocity in the upper 30 meters of the ground.</p></details>
+</div>
+</section>
+<section id="about">
+<div><div class="label">02 / Background</div><h2>About me</h2></div>
+<div><p>I’m a PhD student in Civil and Environmental Engineering at Virginia Tech in Blacksburg, Virginia.</p>
+<p>My research in geotechnical earthquake engineering connects field recordings with ground-motion models. I’m especially interested in why two sites with similar near-surface velocities can respond differently to the same earthquake.</p>
+<a href="https://github.com/santosharyal-byte"><strong>Find me on GitHub</strong></a></div>
+</section>
+</main>
+<footer><span>© Santosh Aryal</span><a href="#top">Back to top ↑</a></footer>
+<script>
+// Draw a deterministic illustration, independent of research data.
+const ridges=document.getElementById('ridges');
+for(let i=0;i<49;i++){
+ let d='',t=i/48;
+ for(let x=0;x<=620;x+=2){
+  const hill=(center,width)=>Math.exp(-(((x-center)/width)**2));
+  const a=hill(220+100*t,82)*138+hill(390-240*t,65)*65+hill(490-85*t,56)*78+hill(105+310*t,54)*42;
+  const noise=8*Math.sin(x*.12+t*5)+5*Math.sin(x*.29-t*6)+3*Math.sin(x*.74+t*13)+2*Math.sin(x*1.7-t*19);
+  const y=250+181*t-(a*(1+.09*Math.sin(x*.055+i*.16))+noise+12*Math.sin(x*.031+9*t))*Math.pow(1-t,.77)*Math.pow(Math.sin(Math.PI*x/620),.6);
+  d+=(x?'L':'M')+x+' '+y.toFixed(1);
+ }
+ const line=document.createElementNS('http://www.w3.org/2000/svg','path');
+ line.setAttribute('d',d+'V460H0');ridges.append(line);
+}
+</script>
+</body></html>
